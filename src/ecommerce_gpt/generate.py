@@ -16,6 +16,8 @@ def generate_text_simple(model, idx, max_new_tokens, context_size):
     context_size:   the longest sequence the model accepts
     returns:        (batch, num_tokens + max_new_tokens) token IDs
     """
+
+    torch.device("cuda")
     for _ in range(max_new_tokens):
         # Keep only the last context_size tokens if the sequence got too long
         idx_cond = idx[:, -context_size:]
