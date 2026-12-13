@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data stays private: never commit raw listings
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Model weights are too big for git (GitHub limit is 100 MB)
+*.pth
+*.pt
+*.safetensors
+gpt2/
+checkpoints/
+
+# Misc
+*.zip
+.env
