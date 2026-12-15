@@ -13,7 +13,7 @@ On 5,000 held-out products the best run (V2) predicts the **exact four-level pat
 72.42%** of products and the correct second level for 89.74%.
 
 - 📊 Full experiment report: [docs/experiments.md](docs/experiments.md)
-- 🤗 Model: `YOUR_USERNAME/commerce-gpt-handmade` (private release candidate, link pending)
+- 🤗 Model: `priyam-ai1103/commerce-gpt-handmade`, folders `v1/` and `v2/` (private release candidate, pending upload)
 - 🕹️ Demo: Gradio Space (pending), source in [hf/space/](hf/space/)
 
 ## Results

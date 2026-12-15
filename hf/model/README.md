@@ -15,11 +15,16 @@ tags:
   - safetensors
 ---
 
-# CommerceGPT (handmade) — V2
+# CommerceGPT (handmade) — V1 and V2
 
 A GPT-2 Small–sized decoder written from scratch in PyTorch, initialised from OpenAI's
 GPT-2 124M weights and fine-tuned to turn a **handmade product title** into its
 **category path**, up to four levels deep.
+
+This repository holds **two fine-tuning runs** of the same model, each in its own folder:
+`v1/` and `v2/`. **V2 is the recommended model.** Each folder has inference weights
+(`model.safetensors`) and the full training checkpoint with optimizer state
+(`training_checkpoint.pth`) for resuming or studying training.
 
 ```
 Input:  Handmade Sterling Silver Butterfly Earrings
@@ -31,7 +36,7 @@ Output: Handmade Products > Jewelry > Earrings > Drop & Dangle
 
 ## Results (5,000 held-out test products)
 
-| Metric | V1 | **V2 (this model)** |
+| Metric | V1 | **V2 (recommended)** |
 |---|---:|---:|
 | Exact path match | 69.24% (3,462) | **72.42% (3,621)** |
 | Level 2 / 3 / 4 cumulative accuracy | 89.18 / 81.28 / 72.79% | **89.74 / 83.22 / 76.07%** |
@@ -40,7 +45,8 @@ Output: Handmade Products > Jewelry > Earrings > Drop & Dangle
 | Predictions outside the training taxonomy | 3 | **1** |
 
 Full-validation loss on category tokens only: V1 0.0807, **V2 0.0739**.
-These weights reproduce all 5,000 evaluation predictions of the training notebook exactly.
+The V2 safetensors weights reproduce all 5,000 evaluation predictions of the training
+notebook exactly. Both exports reload to bit-identical logits.
 
 Both runs were scored on the same 5,000 products. V2 − V1 exact match: **+3.18 points**
 (paired bootstrap 95% interval +2.14 to +4.22; 438 products fixed, 279 broken).
@@ -51,8 +57,8 @@ score much lower (macro F1 7% for paths with ≤10 training examples, 83% for >5
 ## Use
 
 The model is a custom PyTorch module, **not** a `transformers` checkpoint;
-`AutoModelForCausalLM` cannot load it. Install the code from the GitHub repository at the
-pinned commit, then:
+`AutoModelForCausalLM` cannot load it. Install the code from the GitHub repository
+(`pip install git+https://github.com/priyam1103/ecommerce-gpt@0652487`), then:
 
 ```python
 from huggingface_hub import snapshot_download
@@ -60,8 +66,9 @@ import torch
 from ecommerce_gpt.categorize import load_from_release, predict_category
 from ecommerce_gpt.tokenizer import get_tokenizer
 
-folder = snapshot_download("YOUR_USERNAME/commerce-gpt-handmade", revision="PINNED_COMMIT")
-model, config = load_from_release(folder, device="cpu")
+folder = snapshot_download("priyam-ai1103/commerce-gpt-handmade",
+                           allow_patterns=["v2/*.json", "v2/*.safetensors"])
+model, config = load_from_release(f"{folder}/v2", device="cpu")   # or v1
 print(predict_category(model, "Handmade Sterling Silver Butterfly Earrings", get_tokenizer(), "cpu"))
 ```
 
@@ -82,11 +89,27 @@ are rejected rather than silently cut.
 
 ## Files
 
-| File | Contents |
-|---|---|
-| `model.safetensors` | Weights only (no optimizer state), 163,037,184 parameters, fp32 |
-| `gpt_config.json` | `vocab_size` 50257, `context_length` 1024, `emb_dim` 768, `n_heads` 12, `n_layers` 12, `drop_rate` 0.1, `qkv_bias` true |
-| `export_info.json` | Source checkpoint hash, epoch, validation loss, export check |
+Each of `v1/` and `v2/` contains:
+
+| File | Size | Contents |
+|---|---:|---|
+| `model.safetensors` | 702 MB | Inference weights only, 163,037,184 parameters, fp32 |
+| `gpt_config.json` | — | `vocab_size` 50257, `context_length` 1024, `emb_dim` 768, `n_heads` 12, `n_layers` 12, `drop_rate` 0.1, `qkv_bias` true |
+| `export_info.json` | — | Source checkpoint hash, export check |
+| `training_checkpoint.pth` | ~2.0 GB | Full checkpoint: `model_state_dict`, AdamW `optimizer_state_dict`, `config`, the complete step/epoch training `history`, `num_epochs` |
+
+`training_checkpoint.pth` is a PyTorch pickle. It holds only tensors and plain Python
+data, so load it with `torch.load(path, map_location="cpu", weights_only=True)`, which
+refuses to run any code. Use it to resume training:
+
+```python
+ckpt = torch.load("v2/training_checkpoint.pth", map_location="cpu", weights_only=True)
+model = GPTModel(ckpt["config"]); model.load_state_dict(ckpt["model_state_dict"])
+optimizer = torch.optim.AdamW(model.parameters(), lr=5e-5, weight_decay=0.1)
+optimizer.load_state_dict(ckpt["optimizer_state_dict"])
+```
+
+SHA-256: V1 checkpoint `6716165a…2379`, V2 checkpoint `392fadc6…e669`.
 
 The output projection is **not** tied to the token embedding: it started as a copy of
 GPT-2's embedding and the two were trained independently, so the parameter count is
@@ -111,8 +134,15 @@ GPT-2's embedding and the two were trained independently, so the parameter count
 | Hardware | 1 × RTX 3060 12 GB, 56.12 min across both epochs, peak 5.36 GiB allocated |
 | Final losses | train 0.0666, full validation 0.0739 (category tokens only) |
 
-V1 differed in three ways at once (loss over the whole sequence, fp32, non-fused AdamW),
-so the V1→V2 gain cannot be attributed to loss masking alone.
+## Training (V1)
+
+Same data, epochs, batch size, learning rate and weight decay as V2, with three
+differences: loss over the **whole sequence** (prompt, category and end token), fp32
+training (as reported; not recorded in the checkpoint) and non-fused AdamW. 92.62 min
+across both epochs; final full-validation loss 1.1510 on the whole sequence, 0.0807 on
+category tokens only.
+
+V2 changed all three at once, so the V1→V2 gain cannot be attributed to loss masking alone.
 
 ## Data
 
@@ -159,5 +189,6 @@ Base weights: Radford et al., *Language Models are Unsupervised Multitask Learne
 
 ## Links
 
-- Code: https://github.com/priyam1103/ecommerce-gpt (pin: `PINNED_COMMIT`)
-- Demo: `YOUR_USERNAME/commerce-gpt-handmade-demo` (Space)
+- Code: https://github.com/priyam1103/ecommerce-gpt (pinned commit `0652487`)
+- Experiment report: https://github.com/priyam1103/ecommerce-gpt/blob/main/docs/experiments.md
+- Demo: `priyam-ai1103/commerce-gpt-handmade-demo` (Space, pending)

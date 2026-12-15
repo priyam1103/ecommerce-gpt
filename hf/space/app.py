@@ -6,6 +6,7 @@ local folder when MODEL_DIR is set (for testing before upload).
 Environment variables:
     MODEL_REPO      e.g. "your-username/commerce-gpt-handmade"
     MODEL_REVISION  commit hash of the model repo to load (pin it)
+    MODEL_VERSION   folder inside the model repo: "v2" (default) or "v1"
     HF_TOKEN        read-only token, only needed while the model repo is private
     MODEL_DIR       local folder with gpt_config.json + model.safetensors (overrides the above)
 """
@@ -29,7 +30,9 @@ def model_folder():
 
     repo = os.environ["MODEL_REPO"]
     revision = os.environ.get("MODEL_REVISION")
-    paths = [hf_hub_download(repo, f, revision=revision, token=os.environ.get("HF_TOKEN"))
+    version = os.environ.get("MODEL_VERSION", "v2")
+    paths = [hf_hub_download(repo, f"{version}/{f}", revision=revision,
+                             token=os.environ.get("HF_TOKEN"))
              for f in FILES]
     return Path(paths[0]).parent
 
