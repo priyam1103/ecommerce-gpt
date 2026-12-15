@@ -1,0 +1,20 @@
+{
+  "a": "results/v2/predictions_5000.csv",
+  "b": "results/v2/predictions_export.csv",
+  "products": 5000,
+  "identical_predictions": 5000,
+  "different_predictions": 0,
+  "n": 5000,
+  "accuracy_a": 72.42,
+  "accuracy_b": 72.42,
+  "difference_points": 0.0,
+  "bootstrap_95ci_points": [
+    0.0,
+    0.0
+  ],
+  "bootstrap_resamples": 10000,
+  "both_correct": 3621,
+  "b_only_correct_wins": 0,
+  "a_only_correct_regressions": 0,
+  "both_wrong": 1379
+}

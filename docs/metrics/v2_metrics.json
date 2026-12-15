@@ -1,0 +1,177 @@
+{
+  "run": "v2",
+  "predictions_file": "results/v2/predictions_5000.csv",
+  "products": 5000,
+  "exact_matches": 3621,
+  "accuracy": 72.42,
+  "macro_precision": 54.31275591696591,
+  "macro_recall": 46.15921582566637,
+  "macro_f1": 46.92827759911008,
+  "weighted_f1": 70.32016815616934,
+  "evaluated_paths": 261,
+  "levels": [
+    {
+      "level": 1,
+      "cumulative_accuracy": 100.0,
+      "cumulative_denominator": 5000,
+      "conditional_accuracy": 100.0,
+      "conditional_denominator": 5000,
+      "first_errors": 0
+    },
+    {
+      "level": 2,
+      "cumulative_accuracy": 89.74,
+      "cumulative_denominator": 5000,
+      "conditional_accuracy": 89.74,
+      "conditional_denominator": 5000,
+      "first_errors": 513
+    },
+    {
+      "level": 3,
+      "cumulative_accuracy": 83.21579689703809,
+      "cumulative_denominator": 4963,
+      "conditional_accuracy": 92.20808216119669,
+      "conditional_denominator": 4479,
+      "first_errors": 349
+    },
+    {
+      "level": 4,
+      "cumulative_accuracy": 76.0749724366042,
+      "cumulative_denominator": 4535,
+      "conditional_accuracy": 88.2127333162874,
+      "conditional_denominator": 3911,
+      "first_errors": 461
+    }
+  ],
+  "prediction_types": {
+    "exact_match": 3621,
+    "same_parent_error": 471,
+    "different_branch_error": 848,
+    "over_specific": 56,
+    "under_specific": 4
+  },
+  "out_of_taxonomy_predictions": 1,
+  "out_of_taxonomy_examples": [
+    "Handmade Products > Beauty & Grooming > Fragrance > Boys"
+  ],
+  "zero_recall_paths": 73,
+  "never_predicted_paths": 59,
+  "paths_absent_from_training": 0,
+  "paths_f1_below_50": 118,
+  "paths_f1_above_90": 24,
+  "f1_by_training_frequency": [
+    {
+      "frequency_group": "1-10",
+      "categories": 14,
+      "training_products": 90,
+      "evaluation_products": 18,
+      "macro_precision": 7.142857142857143,
+      "macro_recall": 7.142857142857143,
+      "macro_f1": 7.142857142857143
+    },
+    {
+      "frequency_group": "11-25",
+      "categories": 22,
+      "training_products": 340,
+      "evaluation_products": 28,
+      "macro_precision": 23.232323232323232,
+      "macro_recall": 25.0,
+      "macro_f1": 23.553719008264466
+    },
+    {
+      "frequency_group": "26-50",
+      "categories": 33,
+      "training_products": 1259,
+      "evaluation_products": 70,
+      "macro_precision": 34.84848484848485,
+      "macro_recall": 22.828282828282827,
+      "macro_f1": 26.565656565656564
+    },
+    {
+      "frequency_group": "51-100",
+      "categories": 46,
+      "training_products": 3369,
+      "evaluation_products": 160,
+      "macro_precision": 57.3447204968944,
+      "macro_recall": 42.25672877846791,
+      "macro_f1": 46.426767676767675
+    },
+    {
+      "frequency_group": "101-250",
+      "categories": 58,
+      "training_products": 9534,
+      "evaluation_products": 390,
+      "macro_precision": 58.431362698604076,
+      "macro_recall": 49.77637952536533,
+      "macro_f1": 48.69872930397042
+    },
+    {
+      "frequency_group": "251-500",
+      "categories": 29,
+      "training_products": 10315,
+      "evaluation_products": 383,
+      "macro_precision": 68.1610029206645,
+      "macro_recall": 59.34564147345721,
+      "macro_f1": 59.46097788627298
+    },
+    {
+      "frequency_group": "501-1000",
+      "categories": 27,
+      "training_products": 18576,
+      "evaluation_products": 720,
+      "macro_precision": 74.95344369318258,
+      "macro_recall": 61.4973182095693,
+      "macro_f1": 63.85432366524512
+    },
+    {
+      "frequency_group": "1001-5000",
+      "categories": 28,
+      "training_products": 49389,
+      "evaluation_products": 1863,
+      "macro_precision": 74.13142571169575,
+      "macro_recall": 74.05199300709394,
+      "macro_f1": 71.8595817140056
+    },
+    {
+      "frequency_group": "5000+",
+      "categories": 4,
+      "training_products": 42758,
+      "evaluation_products": 1368,
+      "macro_precision": 77.8875048745328,
+      "macro_recall": 89.6188655744041,
+      "macro_f1": 83.19274252548983
+    }
+  ],
+  "one_vs_rest": [
+    {
+      "category": "Handmade Products > Home & Kitchen > Artwork > Prints",
+      "tp": 471,
+      "fp": 89,
+      "fn": 28,
+      "tn": 4412,
+      "precision": 84.10714285714286,
+      "recall": 94.38877755511022,
+      "f1": 88.95184135977337
+    },
+    {
+      "category": "Handmade Products > Jewelry > Necklaces",
+      "tp": 17,
+      "fp": 2,
+      "fn": 45,
+      "tn": 4936,
+      "precision": 89.47368421052632,
+      "recall": 27.419354838709676,
+      "f1": 41.97530864197531
+    },
+    {
+      "category": "Handmade Products > Baby > Nursery > Nursery D\u00e9cor",
+      "tp": 2,
+      "fp": 0,
+      "fn": 14,
+      "tn": 4984,
+      "precision": 100.0,
+      "recall": 12.5,
+      "f1": 22.22222222222222
+    }
+  ]
+}

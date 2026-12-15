@@ -1,0 +1,37 @@
+{
+  "split": "validation",
+  "examples": 8033,
+  "precision": "fp32",
+  "runs": {
+    "notebooks/commerce_gpt_v1.pth": {
+      "response_only": {
+        "loss": 0.08070286361814001,
+        "target_tokens": 123594
+      },
+      "prompt_and_response": {
+        "loss": 1.150998085349007,
+        "target_tokens": 566919
+      }
+    },
+    "notebooks/commerce_gpt_v2.pth": {
+      "response_only": {
+        "loss": 0.073877689574376,
+        "target_tokens": 123594
+      },
+      "prompt_and_response": {
+        "loss": 12.37839449646425,
+        "target_tokens": 566919
+      }
+    },
+    "models/ecommerce-model-124M/model_and_optimizer.pth": {
+      "response_only": {
+        "loss": 5.360088952905563,
+        "target_tokens": 123594
+      },
+      "prompt_and_response": {
+        "loss": 4.981062107463972,
+        "target_tokens": 566919
+      }
+    }
+  }
+}

@@ -1,0 +1,262 @@
+category,precision,recall,f1,evaluation_examples,training_examples,predicted_examples
+Handmade Products > Baby > Carriers,0.0,0.0,0.0,2,13,0
+Handmade Products > Baby > Diaper Changing,0.0,0.0,0.0,2,57,1
+Handmade Products > Baby > Diaper Changing > Diapers & Training Pants,0.0,0.0,0.0,1,9,0
+"Handmade Products > Baby > Health, Bathing & Skin Care",0.0,0.0,0.0,1,55,0
+Handmade Products > Baby > Nursery > Nursery Bedding,62.5,90.9091,74.0741,11,218,16
+Handmade Products > Baby > Nursery > Nursery Décor,100.0,12.5,22.2222,16,520,2
+Handmade Products > Baby > Nursery > Nursery Furniture,0.0,0.0,0.0,5,66,0
+Handmade Products > Baby > Nursing & Feeding,0.0,0.0,0.0,1,11,0
+Handmade Products > Baby > Nursing & Feeding > Bibs & Burp Cloths,100.0,50.0,66.6667,2,48,1
+Handmade Products > Baby > Pacifiers & Teethers > Pacifiers,0.0,0.0,0.0,1,8,0
+Handmade Products > Beauty & Grooming,0.0,0.0,0.0,1,4,0
+Handmade Products > Beauty & Grooming > Fragrance,0.0,0.0,0.0,3,108,0
+Handmade Products > Beauty & Grooming > Fragrance > Men,0.0,0.0,0.0,6,154,0
+Handmade Products > Beauty & Grooming > Fragrance > Women,14.2857,50.0,22.2222,2,162,7
+Handmade Products > Beauty & Grooming > Hair Care,0.0,0.0,0.0,1,18,0
+Handmade Products > Beauty & Grooming > Hair Care > Hair & Scalp Care,0.0,0.0,0.0,7,115,5
+Handmade Products > Beauty & Grooming > Hair Care > Hair Styling Accessories,78.2609,90.0,83.7209,60,1301,69
+Handmade Products > Beauty & Grooming > Hair Care > Shampoo & Conditioner,66.6667,40.0,50.0,5,94,3
+Handmade Products > Beauty & Grooming > Hair Care > Styling Products,0.0,0.0,0.0,2,26,0
+Handmade Products > Beauty & Grooming > Makeup > Eyes,66.6667,66.6667,66.6667,3,30,3
+Handmade Products > Beauty & Grooming > Makeup > Face,0.0,0.0,0.0,1,16,0
+Handmade Products > Beauty & Grooming > Makeup > Lips,100.0,100.0,100.0,2,35,2
+Handmade Products > Beauty & Grooming > Makeup > Nails,100.0,100.0,100.0,1,128,1
+Handmade Products > Beauty & Grooming > Shaving & Hair Removal > Beard & Mustache Care,75.0,50.0,60.0,6,94,4
+Handmade Products > Beauty & Grooming > Shaving & Hair Removal > Razors & Blades,0.0,0.0,0.0,2,14,0
+Handmade Products > Beauty & Grooming > Shaving & Hair Removal > Shaving & Grooming Sets,0.0,0.0,0.0,2,12,0
+"Handmade Products > Beauty & Grooming > Shaving & Hair Removal > Shaving Creams, Lotions & Gels",0.0,0.0,0.0,1,17,0
+Handmade Products > Beauty & Grooming > Skin Care > Body,71.6216,94.6429,81.5385,56,1234,74
+Handmade Products > Beauty & Grooming > Skin Care > Eyes,100.0,100.0,100.0,1,16,1
+Handmade Products > Beauty & Grooming > Skin Care > Face,37.5,37.5,37.5,8,131,8
+"Handmade Products > Beauty & Grooming > Skin Care > Feet, Hands & Nails",0.0,0.0,0.0,2,90,0
+Handmade Products > Beauty & Grooming > Skin Care > Lip Care,75.0,50.0,60.0,6,144,4
+Handmade Products > Beauty & Grooming > Skin Care > Sets & Kits,25.0,50.0,33.3333,2,115,4
+"Handmade Products > Beauty & Grooming > Tools & Accessories > Feet, Hand & Nail Tools",0.0,0.0,0.0,1,31,0
+Handmade Products > Beauty & Grooming > Tools & Accessories > Mirrors & Magnifiers,100.0,66.6667,80.0,3,58,2
+Handmade Products > Beauty & Grooming > Tools & Accessories > Storage & Organization,100.0,50.0,66.6667,8,214,4
+"Handmade Products > Clothing, Shoes & Accessories > Baby > Baby Boys",45.0,81.8182,58.0645,11,389,20
+"Handmade Products > Clothing, Shoes & Accessories > Baby > Baby Girls",66.6667,28.5714,40.0,7,136,3
+"Handmade Products > Clothing, Shoes & Accessories > Boys > Accessories",0.0,0.0,0.0,4,83,1
+"Handmade Products > Clothing, Shoes & Accessories > Boys > Clothing",55.0,64.7059,59.4595,17,407,20
+"Handmade Products > Clothing, Shoes & Accessories > Girls > Accessories",0.0,0.0,0.0,2,22,0
+"Handmade Products > Clothing, Shoes & Accessories > Girls > Clothing",28.5714,15.3846,20.0,13,232,7
+"Handmade Products > Clothing, Shoes & Accessories > Girls > Shoes",0.0,0.0,0.0,1,2,0
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags",0.0,0.0,0.0,2,37,0
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags > Backpack Handbags",100.0,50.0,66.6667,2,43,1
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags > Clutches",100.0,100.0,100.0,2,78,2
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags > Cross-Body Bags",30.0,100.0,46.1538,3,198,10
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags > Satchels",0.0,0.0,0.0,1,15,0
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags > Totes",73.6842,77.7778,75.6757,18,525,19
+"Handmade Products > Clothing, Shoes & Accessories > Handbags & Shoulder Bags > Wristlets",50.0,25.0,33.3333,4,61,2
+"Handmade Products > Clothing, Shoes & Accessories > Insoles & Shoe Accessories > Boot Bracelets",0.0,0.0,0.0,1,28,0
+"Handmade Products > Clothing, Shoes & Accessories > Insoles & Shoe Accessories > Decorative Shoe Clips",100.0,80.0,88.8889,5,85,4
+"Handmade Products > Clothing, Shoes & Accessories > Luggage & Travel Gear > Bags",0.0,0.0,0.0,2,50,1
+"Handmade Products > Clothing, Shoes & Accessories > Luggage & Travel Gear > Key & Identification Accessories",81.25,92.0354,86.3071,113,2984,128
+"Handmade Products > Clothing, Shoes & Accessories > Luggage & Travel Gear > Luggage",0.0,0.0,0.0,4,186,1
+"Handmade Products > Clothing, Shoes & Accessories > Luggage & Travel Gear > Travel Accessories",42.8571,50.0,46.1538,12,271,14
+"Handmade Products > Clothing, Shoes & Accessories > Luggage & Travel Gear > Wallets & Bag Accessories",60.4651,86.6667,71.2329,30,947,43
+"Handmade Products > Clothing, Shoes & Accessories > Men > Accessories",59.5745,80.0,68.2927,35,840,47
+"Handmade Products > Clothing, Shoes & Accessories > Men > Clothing",73.9884,89.5105,81.0127,143,2576,173
+"Handmade Products > Clothing, Shoes & Accessories > Men > Shoes",66.6667,66.6667,66.6667,3,68,3
+"Handmade Products > Clothing, Shoes & Accessories > Women > Accessories",78.5714,59.4595,67.6923,37,1023,28
+"Handmade Products > Clothing, Shoes & Accessories > Women > Clothing",72.5,53.7037,61.7021,54,1063,40
+"Handmade Products > Clothing, Shoes & Accessories > Women > Shoes",81.8182,90.0,85.7143,10,240,11
+Handmade Products > Electronics Accessories > Camera & Photo Accessories,100.0,57.1429,72.7273,7,73,4
+Handmade Products > Electronics Accessories > Cell Phone Accessories,93.5484,96.6667,95.082,30,650,31
+Handmade Products > Electronics Accessories > Computer Accessories > Mouse Pads,85.7143,85.7143,85.7143,7,77,7
+Handmade Products > Electronics Accessories > Fitness Tracker Bands & Straps,75.0,100.0,85.7143,12,347,16
+"Handmade Products > Electronics Accessories > Laptop Accessories > Bags, Cases & Sleeves",0.0,0.0,0.0,1,84,4
+Handmade Products > Electronics Accessories > Laptop Accessories > Skins & Decals,62.5,31.25,41.6667,16,415,8
+Handmade Products > Handmade Gift Shop,0.0,0.0,0.0,10,186,0
+Handmade Products > Handmade Small Business Promotion - Jewelry > Rocky MFN - Jewelry,100.0,16.6667,28.5714,6,144,1
+Handmade Products > Handmade_Prime_Test,0.0,0.0,0.0,21,453,0
+Handmade Products > Health & Personal Care > Personal Care > Bath & Bathing Accessories,66.6667,60.0,63.1579,10,332,9
+Handmade Products > Health & Personal Care > Personal Care > Deodorants & Antiperspirants,100.0,33.3333,50.0,3,69,1
+Handmade Products > Health & Personal Care > Personal Care > Face Masks,89.4737,94.4444,91.8919,18,816,19
+Handmade Products > Health & Personal Care > Wellness & Relaxation,0.0,0.0,0.0,1,15,0
+Handmade Products > Home & Kitchen,0.0,0.0,0.0,1,11,0
+Handmade Products > Home & Kitchen > Artwork > Drawings,100.0,16.6667,28.5714,6,134,1
+Handmade Products > Home & Kitchen > Artwork > Mixed Media,33.3333,48.5294,39.521,68,1376,99
+Handmade Products > Home & Kitchen > Artwork > Paintings,58.3333,30.4348,40.0,23,454,12
+Handmade Products > Home & Kitchen > Artwork > Photographs,70.0,70.0,70.0,20,593,20
+Handmade Products > Home & Kitchen > Artwork > Posters,71.0526,52.9412,60.6742,51,989,38
+Handmade Products > Home & Kitchen > Artwork > Prints,81.5385,95.5912,88.0074,499,15644,585
+Handmade Products > Home & Kitchen > Artwork > Wall Stickers,34.4371,89.6552,49.7608,58,1674,151
+Handmade Products > Home & Kitchen > Bath > Bath Linen,0.0,0.0,0.0,1,40,1
+Handmade Products > Home & Kitchen > Bath > Bathroom Accessories,0.0,0.0,0.0,2,223,4
+Handmade Products > Home & Kitchen > Bath > Bathroom Fixtures,0.0,0.0,0.0,4,112,0
+Handmade Products > Home & Kitchen > Bedding > Bedspreads & Coverlets,0.0,0.0,0.0,1,10,0
+Handmade Products > Home & Kitchen > Bedding > Blankets & Quilts,50.0,33.3333,40.0,3,144,2
+Handmade Products > Home & Kitchen > Bedding > Duvets & Duvet Covers,0.0,0.0,0.0,2,7,0
+Handmade Products > Home & Kitchen > Bedding > Sheets & Pillowcases,50.0,16.6667,25.0,6,67,2
+Handmade Products > Home & Kitchen > Cleaning Supplies > Cleaning Tools,0.0,0.0,0.0,2,92,1
+Handmade Products > Home & Kitchen > Furniture > Bedroom Furniture,0.0,0.0,0.0,1,11,0
+Handmade Products > Home & Kitchen > Furniture > Children's Furniture,0.0,0.0,0.0,2,53,1
+Handmade Products > Home & Kitchen > Furniture > Hallway Furniture,0.0,0.0,0.0,2,55,1
+Handmade Products > Home & Kitchen > Furniture > Home Bar Furniture,0.0,0.0,0.0,1,29,0
+Handmade Products > Home & Kitchen > Furniture > Home Office Furniture,0.0,0.0,0.0,5,36,0
+Handmade Products > Home & Kitchen > Furniture > Kitchen & Dining Room Furniture,0.0,0.0,0.0,1,70,0
+Handmade Products > Home & Kitchen > Furniture > Living Room Furniture,64.7059,91.6667,75.8621,12,291,17
+Handmade Products > Home & Kitchen > Home Décor,0.0,0.0,0.0,9,383,0
+Handmade Products > Home & Kitchen > Home Décor > Candles & Holders,0.0,0.0,0.0,1,29,0
+Handmade Products > Home & Kitchen > Home Décor > Children's Room Décor,48.5714,36.1702,41.4634,47,1243,35
+Handmade Products > Home & Kitchen > Home Décor > Clocks,92.5926,89.2857,90.9091,28,548,27
+"Handmade Products > Home & Kitchen > Home Décor > Curtains, Blinds & Shutters",100.0,25.0,40.0,4,71,1
+Handmade Products > Home & Kitchen > Home Décor > Decorative Accessories,78.6713,61.9835,69.3374,363,10861,286
+Handmade Products > Home & Kitchen > Home Décor > Doormats,87.5,100.0,93.3333,7,184,8
+Handmade Products > Home & Kitchen > Home Décor > Doorstops,0.0,0.0,0.0,1,28,0
+Handmade Products > Home & Kitchen > Home Décor > Gift Baskets,0.0,0.0,0.0,2,45,0
+Handmade Products > Home & Kitchen > Home Décor > Guestbooks,50.0,54.5455,52.1739,11,228,12
+Handmade Products > Home & Kitchen > Home Décor > Home Fragrance,69.2308,81.8182,75.0,22,1015,26
+Handmade Products > Home & Kitchen > Home Décor > Magnets,76.6667,100.0,86.7925,23,726,30
+Handmade Products > Home & Kitchen > Home Décor > Memo Boards,40.0,28.5714,33.3333,7,82,5
+Handmade Products > Home & Kitchen > Home Décor > Mirrors,83.3333,100.0,90.9091,5,176,6
+Handmade Products > Home & Kitchen > Home Décor > Photo Albums & Frames,63.6364,60.8696,62.2222,23,581,22
+Handmade Products > Home & Kitchen > Home Décor > Signs & Plaques,70.4545,71.5385,70.9924,130,4191,132
+Handmade Products > Home & Kitchen > Home Décor > Slipcovers,100.0,100.0,100.0,3,54,3
+Handmade Products > Home & Kitchen > Home Décor > Tapestries,50.0,33.3333,40.0,3,176,2
+Handmade Products > Home & Kitchen > Home Décor > Terrariums,0.0,0.0,0.0,2,47,0
+Handmade Products > Home & Kitchen > Home Décor > Throw Pillows,94.1176,88.8889,91.4286,18,502,17
+Handmade Products > Home & Kitchen > Home Décor > Vases,66.6667,33.3333,44.4444,6,200,3
+Handmade Products > Home & Kitchen > Kitchen & Dining > Bakeware,74.0741,96.3855,83.7696,83,1363,108
+Handmade Products > Home & Kitchen > Kitchen & Dining > Containers & Storage,20.0,16.6667,18.1818,6,176,5
+Handmade Products > Home & Kitchen > Kitchen & Dining > Cookware,66.6667,40.0,50.0,5,247,3
+Handmade Products > Home & Kitchen > Kitchen & Dining > Kitchen Linen,83.908,96.0526,89.5706,76,2666,87
+Handmade Products > Home & Kitchen > Kitchen & Dining > Kitchen Utensils & Tools,86.6667,56.5217,68.4211,23,390,15
+Handmade Products > Home & Kitchen > Kitchen & Dining > Tableware,60.5769,94.0299,73.6842,67,2211,104
+Handmade Products > Home & Kitchen > Lighting,0.0,0.0,0.0,2,96,0
+Handmade Products > Home & Kitchen > Lighting > Ceiling Lighting,75.0,75.0,75.0,4,63,4
+Handmade Products > Home & Kitchen > Lighting > Lamps,60.0,81.8182,69.2308,11,196,15
+Handmade Products > Home & Kitchen > Lighting > Lightswitch Plates,82.6087,100.0,90.4762,19,364,23
+Handmade Products > Home & Kitchen > Lighting > Outdoor Lighting,100.0,50.0,66.6667,2,15,1
+Handmade Products > Home & Kitchen > Lighting > Wall Lighting Fixtures,44.4444,57.1429,50.0,7,89,9
+"Handmade Products > Home & Kitchen > Patio, Lawn & Garden",0.0,0.0,0.0,2,106,0
+"Handmade Products > Home & Kitchen > Patio, Lawn & Garden > Backyard Birding",66.6667,66.6667,66.6667,3,94,3
+"Handmade Products > Home & Kitchen > Patio, Lawn & Garden > Outdoor Décor",77.7778,31.8182,45.1613,22,910,9
+Handmade Products > Home & Kitchen > Storage & Organization,0.0,0.0,0.0,5,101,1
+Handmade Products > Home & Kitchen > Storage & Organization > Baskets & Bins,25.0,60.0,35.2941,5,341,12
+Handmade Products > Home & Kitchen > Storage & Organization > Clothing & Wardrobe Storage,0.0,0.0,0.0,2,62,1
+Handmade Products > Home & Kitchen > Storage & Organization > Home Storage Hooks,50.0,37.5,42.8571,8,357,6
+Handmade Products > Home & Kitchen > Storage & Organization > Racks & Shelves,37.5,69.2308,48.6486,13,273,24
+Handmade Products > Home & Kitchen > Storage & Organization > Storage Bags,0.0,0.0,0.0,3,39,0
+Handmade Products > Home & Kitchen > Storage & Organization > Wedding Dress Hangers,66.6667,100.0,80.0,2,56,3
+Handmade Products > Jewelry,0.0,0.0,0.0,3,50,0
+Handmade Products > Jewelry > Accessories > Boxes & Organizers,81.8182,69.2308,75.0,13,303,11
+Handmade Products > Jewelry > Accessories > Ring Cushions,0.0,0.0,0.0,1,15,0
+Handmade Products > Jewelry > Body Jewelry > Anklets,80.0,100.0,88.8889,12,386,15
+Handmade Products > Jewelry > Body Jewelry > Barefoot Sandals,100.0,100.0,100.0,2,35,2
+Handmade Products > Jewelry > Body Jewelry > Body Chains,100.0,83.3333,90.9091,6,51,5
+Handmade Products > Jewelry > Body Jewelry > Piercing Jewelry,92.6829,79.1667,85.3933,48,1353,41
+Handmade Products > Jewelry > Body Jewelry > Toe Rings,66.6667,100.0,80.0,2,115,3
+Handmade Products > Jewelry > Bracelets,0.0,0.0,0.0,2,82,0
+Handmade Products > Jewelry > Bracelets > Bangle,72.2222,53.0612,61.1765,49,1374,36
+Handmade Products > Jewelry > Bracelets > Charm,51.8987,63.0769,56.9444,65,1857,79
+Handmade Products > Jewelry > Bracelets > Cuff,70.5882,75.0,72.7273,32,1248,34
+Handmade Products > Jewelry > Bracelets > Hand Chain,0.0,0.0,0.0,6,112,0
+Handmade Products > Jewelry > Bracelets > Link,10.0,7.6923,8.6957,13,525,10
+Handmade Products > Jewelry > Bracelets > Stretch,58.9041,86.0,69.9187,50,1422,73
+Handmade Products > Jewelry > Bracelets > Wrap,64.5161,48.7805,55.5556,41,668,31
+"Handmade Products > Jewelry > Brooches, Buttons & Pins > Brooches",76.9231,62.5,68.9655,16,379,13
+"Handmade Products > Jewelry > Brooches, Buttons & Pins > Buttons",69.2308,100.0,81.8182,9,121,13
+"Handmade Products > Jewelry > Brooches, Buttons & Pins > Pins",50.0,62.5,55.5556,8,440,10
+Handmade Products > Jewelry > Charms,60.0,36.3636,45.283,33,634,20
+Handmade Products > Jewelry > Cufflinks & Shirt Accessories > Cufflinks,100.0,100.0,100.0,17,208,17
+Handmade Products > Jewelry > Cufflinks & Shirt Accessories > Tie Clips,100.0,75.0,85.7143,4,88,3
+Handmade Products > Jewelry > Cufflinks & Shirt Accessories > Tie Pins,100.0,50.0,66.6667,2,49,1
+Handmade Products > Jewelry > Earrings,0.0,0.0,0.0,2,12,0
+Handmade Products > Jewelry > Earrings > Drop & Dangle,82.8704,90.8629,86.6828,197,6654,216
+Handmade Products > Jewelry > Earrings > Ear Climbers & Jackets,80.0,40.0,53.3333,10,226,5
+Handmade Products > Jewelry > Earrings > Ear Cuff,60.0,100.0,75.0,3,217,5
+Handmade Products > Jewelry > Earrings > Hoop,78.5714,68.75,73.3333,32,929,28
+Handmade Products > Jewelry > Earrings > Stud,70.2381,80.8219,75.1592,73,2898,84
+Handmade Products > Jewelry > Earrings > Threader,0.0,0.0,0.0,1,132,2
+Handmade Products > Jewelry > Jewelry Sets,71.4286,35.7143,47.619,14,480,7
+Handmade Products > Jewelry > Necklaces,76.1905,25.8065,38.5542,62,1760,21
+Handmade Products > Jewelry > Necklaces > Bib,100.0,33.3333,50.0,3,53,1
+Handmade Products > Jewelry > Necklaces > Chain,33.3333,4.3478,7.6923,23,848,3
+Handmade Products > Jewelry > Necklaces > Choker,78.9474,57.6923,66.6667,26,602,19
+Handmade Products > Jewelry > Necklaces > Lariat & Y,75.0,33.3333,46.1538,9,154,4
+Handmade Products > Jewelry > Necklaces > Pendant,73.4177,93.8511,82.3864,309,9599,395
+Handmade Products > Jewelry > Necklaces > Strand,66.6667,61.5385,64.0,13,581,12
+Handmade Products > Jewelry > Prayer & Meditation Beads,63.1579,85.7143,72.7273,14,365,19
+Handmade Products > Jewelry > Rings,0.0,0.0,0.0,1,10,0
+Handmade Products > Jewelry > Rings > Band,64.2857,43.9024,52.1739,41,1071,28
+Handmade Products > Jewelry > Rings > Midi,0.0,0.0,0.0,2,58,0
+Handmade Products > Jewelry > Rings > Signet,63.6364,58.3333,60.8696,12,179,11
+Handmade Products > Jewelry > Rings > Solitaire,71.4286,35.7143,47.619,14,133,7
+Handmade Products > Jewelry > Rings > Stacking,54.8387,60.7143,57.6271,28,880,31
+Handmade Products > Jewelry > Rings > Statement,63.3929,76.3441,69.2683,93,2345,112
+Handmade Products > Jewelry > Rings > Wedding & Engagement,31.5789,42.8571,36.3636,14,258,19
+Handmade Products > Jewelry > Watches,75.0,60.0,66.6667,5,82,4
+Handmade Products > Last minute gifts > Baby,0.0,0.0,0.0,3,157,1
+Handmade Products > Last minute gifts > Beauty & Grooming,57.1429,29.6296,39.0244,27,501,14
+Handmade Products > Last minute gifts > Clothing,0.0,0.0,0.0,4,44,0
+Handmade Products > Last minute gifts > Handbags & Accessories,50.0,16.6667,25.0,12,215,4
+Handmade Products > Last minute gifts > Home & Kitchen,0.0,0.0,0.0,25,1013,1
+Handmade Products > Last minute gifts > Pet Supplies,16.6667,28.5714,21.0526,7,230,12
+Handmade Products > Last minute gifts > Sporting Goods,0.0,0.0,0.0,9,162,0
+Handmade Products > Last minute gifts > Toys & Games,41.6667,44.1176,42.8571,34,648,36
+Handmade Products > Northeast States > New York,0.0,0.0,0.0,1,4,0
+Handmade Products > Pet Collars,0.0,0.0,0.0,1,9,0
+Handmade Products > Pet Supplies > Cats > Apparel & Accessories,61.5385,88.8889,72.7273,9,209,13
+"Handmade Products > Pet Supplies > Cats > Collars, Leashes & Accessories",44.4444,66.6667,53.3333,6,316,9
+Handmade Products > Pet Supplies > Cats > Feeding & Watering Supplies,0.0,0.0,0.0,2,34,0
+Handmade Products > Pet Supplies > Cats > Toys,100.0,75.0,85.7143,4,92,3
+Handmade Products > Pet Supplies > Dogs > Apparel & Accessories,0.0,0.0,0.0,6,125,2
+Handmade Products > Pet Supplies > Dogs > Beds & Furniture,100.0,100.0,100.0,1,16,1
+"Handmade Products > Pet Supplies > Dogs > Collars, Harnesses & Leashes",71.4286,55.5556,62.5,9,336,7
+Handmade Products > Pet Supplies > Dogs > Feeding & Watering Supplies,66.6667,66.6667,66.6667,3,36,3
+Handmade Products > Pet Supplies > Dogs > Storage & Organization,0.0,0.0,0.0,1,37,2
+Handmade Products > Pet Supplies > Dogs > Toys,50.0,50.0,50.0,4,48,4
+Handmade Products > Pet Supplies > Dogs > Treats,66.6667,66.6667,66.6667,3,47,3
+Handmade Products > Rocky Mountain States > Colorado,0.0,0.0,0.0,1,1,0
+Handmade Products > Southeast States > Louisiana,0.0,0.0,0.0,1,3,0
+Handmade Products > Sports & Outdoors > Camping & Hiking,0.0,0.0,0.0,1,27,0
+Handmade Products > Sports & Outdoors > Camping & Hiking > Fire Starters,0.0,0.0,0.0,3,7,0
+Handmade Products > Sports & Outdoors > Camping & Hiking > Walking Sticks,100.0,50.0,66.6667,2,38,1
+Handmade Products > Sports & Outdoors > Car & Vehicle Accessories,0.0,0.0,0.0,2,65,0
+Handmade Products > Sports & Outdoors > Car & Vehicle Accessories > Decals,71.4286,33.3333,45.4545,30,642,14
+Handmade Products > Sports & Outdoors > Car & Vehicle Accessories > Golf Cart Seats & Covers,66.6667,66.6667,66.6667,3,66,3
+Handmade Products > Sports & Outdoors > Car & Vehicle Accessories > Hitch Covers,100.0,100.0,100.0,1,14,1
+Handmade Products > Sports & Outdoors > Car & Vehicle Accessories > Plates,100.0,33.3333,50.0,3,26,1
+Handmade Products > Sports & Outdoors > Cycling,0.0,0.0,0.0,1,20,0
+Handmade Products > Sports & Outdoors > Fishing,100.0,20.0,33.3333,5,63,1
+Handmade Products > Sports & Outdoors > Hunting & Shooting,0.0,0.0,0.0,1,24,0
+Handmade Products > Sports & Outdoors > Hunting & Shooting > Archery,0.0,0.0,0.0,1,8,0
+Handmade Products > Sports & Outdoors > Hunting & Shooting > Gun Accessories,94.7368,90.0,92.3077,20,309,19
+Handmade Products > Sports & Outdoors > Hunting & Shooting > Knives & Accessories,80.0,66.6667,72.7273,6,140,5
+Handmade Products > Sports & Outdoors > Sports & Fitness,0.0,0.0,0.0,2,73,0
+Handmade Products > Sports & Outdoors > Sports & Fitness > Accessories,0.0,0.0,0.0,3,34,0
+Handmade Products > Sports & Outdoors > Sports & Fitness > Golf,100.0,100.0,100.0,2,61,2
+Handmade Products > Stationery & Party Supplies > Party Supplies,0.0,0.0,0.0,6,101,0
+Handmade Products > Stationery & Party Supplies > Party Supplies > Centerpieces,53.8462,53.8462,53.8462,13,237,13
+Handmade Products > Stationery & Party Supplies > Party Supplies > Ceremony Programs,0.0,0.0,0.0,2,8,0
+Handmade Products > Stationery & Party Supplies > Party Supplies > Confetti,83.3333,71.4286,76.9231,14,325,12
+Handmade Products > Stationery & Party Supplies > Party Supplies > Decorations,60.0,21.2121,31.3433,99,2303,35
+Handmade Products > Stationery & Party Supplies > Party Supplies > Garlands & Decorative Banners,48.3333,96.6667,64.4444,30,624,60
+Handmade Products > Stationery & Party Supplies > Party Supplies > Party Favors,83.9286,69.1176,75.8065,68,1344,56
+Handmade Products > Stationery & Party Supplies > Party Supplies > Place Cards,0.0,0.0,0.0,1,50,0
+Handmade Products > Stationery & Party Supplies > Party Supplies > Table Numbers,0.0,0.0,0.0,2,40,0
+Handmade Products > Stationery & Party Supplies > Pens & Pencils,90.9091,100.0,95.2381,10,122,11
+Handmade Products > Stationery & Party Supplies > Stationery,0.0,0.0,0.0,3,91,0
+Handmade Products > Stationery & Party Supplies > Stationery > Appointment Books & Planners,50.0,50.0,50.0,6,333,6
+Handmade Products > Stationery & Party Supplies > Stationery > Books & Journals,68.1818,83.3333,75.0,18,582,22
+Handmade Products > Stationery & Party Supplies > Stationery > Gift Wrapping Paper,66.6667,100.0,80.0,2,89,3
+Handmade Products > Stationery & Party Supplies > Stationery > Invitations,79.0698,85.0,81.9277,40,765,43
+Handmade Products > Stationery & Party Supplies > Stationery > Labels,33.3333,10.0,15.3846,10,356,3
+Handmade Products > Stationery & Party Supplies > Stationery > Notecards & Greeting Cards,76.25,84.7222,80.2632,72,1815,80
+Handmade Products > Stationery & Party Supplies > Stationery > Paper,100.0,33.3333,50.0,6,114,2
+Handmade Products > Stationery & Party Supplies > Stationery > Stamps,75.0,85.7143,80.0,7,149,8
+Handmade Products > Stationery & Party Supplies > Stationery > Stickers,68.5393,84.7222,75.7764,72,1666,89
+Handmade Products > Stationery & Party Supplies > Stationery > Wall Calendars,0.0,0.0,0.0,1,43,0
+Handmade Products > Toys & Games > Baby & Toddler Toys,40.0,100.0,57.1429,4,163,10
+"Handmade Products > Toys & Games > Dolls, Toy Figures & Accessories",40.0,37.5,38.7097,16,262,15
+Handmade Products > Toys & Games > Lawn & Playground,100.0,75.0,85.7143,4,79,3
+Handmade Products > Toys & Games > Learning & Education,50.0,45.4545,47.619,11,155,10
+Handmade Products > Toys & Games > Novelty & Gag Toys,100.0,25.0,40.0,4,80,1
+Handmade Products > Toys & Games > Novelty & Gag Toys > Magnets & Magnetic Toys,0.0,0.0,0.0,1,19,0
+Handmade Products > Toys & Games > Novelty & Gag Toys > Temporary Tattoos,0.0,0.0,0.0,1,14,0
+Handmade Products > Toys & Games > Plushies & Stuffed Animals,81.8182,75.0,78.2609,12,180,11
+Handmade Products > Toys & Games > Pretend Play,0.0,0.0,0.0,2,125,6
+Handmade Products > Toys & Games > Puzzles,25.0,100.0,40.0,1,139,4

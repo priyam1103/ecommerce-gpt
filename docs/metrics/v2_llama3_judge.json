@@ -1,0 +1,74 @@
+{
+  "judge": {
+    "model": "llama3:latest (Ollama, 8.0B, Q4_0)",
+    "model_digest_prefix": "365c0bd3c000",
+    "options": {
+      "temperature": 0,
+      "seed": 123,
+      "num_ctx": 2048,
+      "num_predict": 200
+    },
+    "verdicts": [
+      "correct",
+      "acceptable",
+      "partially_correct",
+      "incorrect",
+      "uncertain"
+    ],
+    "input_fields": [
+      "product_title",
+      "reference_category",
+      "predicted_category"
+    ],
+    "rubric_location": "notebooks/commerce-gpt-v2.ipynb (JUDGE_SYSTEM_PROMPT cell)"
+  },
+  "products": 5000,
+  "exact_matches_auto_accepted": 3621,
+  "judged_mismatches": 1379,
+  "verdict_counts": {
+    "correct": 565,
+    "incorrect": 219,
+    "partially_correct": 28,
+    "acceptable": 567
+  },
+  "hybrid_acceptance_percent": 95.06,
+  "hybrid_acceptance_with_half_partial_percent": 95.34,
+  "acceptance_rate_among_mismatches_percent": 82.08846990572879,
+  "by_prediction_type": {
+    "different_branch_error": {
+      "acceptable": 333,
+      "correct": 304,
+      "incorrect": 193,
+      "partially_correct": 18
+    },
+    "over_specific": {
+      "acceptable": 1,
+      "correct": 54,
+      "incorrect": 1,
+      "partially_correct": 0
+    },
+    "same_parent_error": {
+      "acceptable": 230,
+      "correct": 206,
+      "incorrect": 25,
+      "partially_correct": 10
+    },
+    "under_specific": {
+      "acceptable": 3,
+      "correct": 1,
+      "incorrect": 0,
+      "partially_correct": 0
+    }
+  },
+  "total_judge_seconds": 5171.301424197998,
+  "distinct_reasons": 1168,
+  "most_repeated_reason": {
+    "text": "The predicted category accurately describes the product, including its relevant subtype.",
+    "count": 118
+  },
+  "caveats": [
+    "Only mismatches were judged; exact matches were never shown to the judge.",
+    "The judge saw the reference category, so its verdicts are not blind.",
+    "No calibration on deliberately wrong labels or human audit has been run."
+  ]
+}

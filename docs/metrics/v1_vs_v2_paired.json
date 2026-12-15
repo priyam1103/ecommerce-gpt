@@ -1,0 +1,72 @@
+{
+  "a": "results/v1/predictions_5000.csv",
+  "b": "results/v2/predictions_5000.csv",
+  "products": 5000,
+  "identical_predictions": 3888,
+  "different_predictions": 1112,
+  "n": 5000,
+  "accuracy_a": 69.24,
+  "accuracy_b": 72.42,
+  "difference_points": 3.179999999999994,
+  "bootstrap_95ci_points": [
+    2.1399999999999975,
+    4.2200000000000015
+  ],
+  "bootstrap_resamples": 10000,
+  "both_correct": 3183,
+  "b_only_correct_wins": 438,
+  "a_only_correct_regressions": 279,
+  "both_wrong": 1100,
+  "first_differences": [
+    {
+      "input": "LPN Lvn Nurse Gift Charm with Bracelet, Necklace, Keychain, With She believed She Could, Jewelry for Women, LPN Nurse Gift, LVN Nurse Gift",
+      "predicted": "Handmade Products > Jewelry > Charms",
+      "predicted_b": "Handmade Products > Jewelry > Necklaces"
+    },
+    {
+      "input": "Brass Chandelier Starburst 3 Arm Pendant Light Flush Mount",
+      "predicted": "Handmade Products > Jewelry > Necklaces > Pendant",
+      "predicted_b": "Handmade Products > Home & Kitchen > Lighting > Outdoor Lighting"
+    },
+    {
+      "input": "Delicate Black Spinel Necklace With Black Pearl In Sterling Silver, Tiny Black Gemstone Dainty Choker, Black Spinel & Black Pearl Jewelry",
+      "predicted": "Handmade Products > Jewelry > Necklaces > Pendant",
+      "predicted_b": "Handmade Products > Jewelry > Necklaces > Choker"
+    },
+    {
+      "input": "Blue & Yellow Personalized SCUBA Diver Sign for Kids Room, Kids Room Sign",
+      "predicted": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Children's Room D\u00e9cor",
+      "predicted_b": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Signs & Plaques"
+    },
+    {
+      "input": "Painted Kindness Message Rocks",
+      "predicted": "Handmade Products > Home & Kitchen > Artwork > Mixed Media",
+      "predicted_b": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Decorative Accessories"
+    },
+    {
+      "input": "Chicago Bean Wall Art, Chicago Skyline, Cloud Gate, Millennium Park, Photo Print - Photo Wood Block - Framed Print - Canvas, 4x6 to 32x48",
+      "predicted": "Handmade Products > Home & Kitchen > Artwork > Photographs",
+      "predicted_b": "Handmade Products > Home & Kitchen > Artwork > Prints"
+    },
+    {
+      "input": "Hummingbird Rear View Mirror, Hummingbird Car Diffuser, Sobriety Support Gifts",
+      "predicted": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Mirrors",
+      "predicted_b": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Decorative Accessories"
+    },
+    {
+      "input": "DON'T LET THE CAT OUT - PICK COLOR & SIZE - Front Door Caution Warning Vinyl Decal Sticker A",
+      "predicted": "Handmade Products > Home & Kitchen > Artwork > Wall Stickers",
+      "predicted_b": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Decorative Accessories"
+    },
+    {
+      "input": "4x2\" Peace Love Pitties Pitbull staffordshirt Terrier Sky Blue Quality Laminated Sticker Decal",
+      "predicted": "Handmade Products > Home & Kitchen > Artwork > Wall Stickers",
+      "predicted_b": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Decorative Accessories"
+    },
+    {
+      "input": "Ax Sling, Bushcraft Ax Carrier, Bucksaw Bag, Campcraft Axe & Saw Carrier, Agawa Saw Bag",
+      "predicted": "Handmade Products > Last minute gifts > Toys & Games",
+      "predicted_b": "Handmade Products > Home & Kitchen > Home D\u00e9cor > Decorative Accessories"
+    }
+  ]
+}

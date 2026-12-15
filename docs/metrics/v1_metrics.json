@@ -1,0 +1,179 @@
+{
+  "run": "v1",
+  "predictions_file": "results/v1/predictions_5000.csv",
+  "products": 5000,
+  "exact_matches": 3462,
+  "accuracy": 69.24,
+  "macro_precision": 46.08089581984045,
+  "macro_recall": 42.07616136651612,
+  "macro_f1": 41.61198063504471,
+  "weighted_f1": 66.5915150877304,
+  "evaluated_paths": 261,
+  "levels": [
+    {
+      "level": 1,
+      "cumulative_accuracy": 100.0,
+      "cumulative_denominator": 5000,
+      "conditional_accuracy": 100.0,
+      "conditional_denominator": 5000,
+      "first_errors": 0
+    },
+    {
+      "level": 2,
+      "cumulative_accuracy": 89.18,
+      "cumulative_denominator": 5000,
+      "conditional_accuracy": 89.18,
+      "conditional_denominator": 5000,
+      "first_errors": 541
+    },
+    {
+      "level": 3,
+      "cumulative_accuracy": 81.28148297400766,
+      "cumulative_denominator": 4963,
+      "conditional_accuracy": 90.54994388327722,
+      "conditional_denominator": 4455,
+      "first_errors": 421
+    },
+    {
+      "level": 4,
+      "cumulative_accuracy": 72.78941565600881,
+      "cumulative_denominator": 4535,
+      "conditional_accuracy": 86.52686762778505,
+      "conditional_denominator": 3815,
+      "first_errors": 514
+    }
+  ],
+  "prediction_types": {
+    "exact_match": 3462,
+    "same_parent_error": 530,
+    "different_branch_error": 939,
+    "under_specific": 7,
+    "over_specific": 62
+  },
+  "out_of_taxonomy_predictions": 3,
+  "out_of_taxonomy_examples": [
+    "Handmade Products > Clothing, Shoes & Accessories > Insoles & Shoe Accessories > Golf Clips",
+    "Handmade Products > Pet Supplies > Cats > Storage & Organization",
+    "Handmade Products > Toys & Games > Chess Pieces"
+  ],
+  "zero_recall_paths": 90,
+  "never_predicted_paths": 71,
+  "paths_absent_from_training": 0,
+  "paths_f1_below_50": 137,
+  "paths_f1_above_90": 20,
+  "f1_by_training_frequency": [
+    {
+      "frequency_group": "1-10",
+      "categories": 14,
+      "training_products": 90,
+      "evaluation_products": 18,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0
+    },
+    {
+      "frequency_group": "11-25",
+      "categories": 22,
+      "training_products": 340,
+      "evaluation_products": 28,
+      "macro_precision": 18.181818181818183,
+      "macro_recall": 15.909090909090908,
+      "macro_f1": 16.666666666666664
+    },
+    {
+      "frequency_group": "26-50",
+      "categories": 33,
+      "training_products": 1259,
+      "evaluation_products": 70,
+      "macro_precision": 28.78787878787879,
+      "macro_recall": 20.707070707070706,
+      "macro_f1": 23.232323232323232
+    },
+    {
+      "frequency_group": "51-100",
+      "categories": 46,
+      "training_products": 3369,
+      "evaluation_products": 160,
+      "macro_precision": 52.06866804692891,
+      "macro_recall": 38.84575569358178,
+      "macro_f1": 42.21845787063178
+    },
+    {
+      "frequency_group": "101-250",
+      "categories": 58,
+      "training_products": 9534,
+      "evaluation_products": 390,
+      "macro_precision": 45.96982040947558,
+      "macro_recall": 43.96985677158091,
+      "macro_f1": 41.025669466153175
+    },
+    {
+      "frequency_group": "251-500",
+      "categories": 29,
+      "training_products": 10315,
+      "evaluation_products": 383,
+      "macro_precision": 56.00074429134358,
+      "macro_recall": 57.682596516378155,
+      "macro_f1": 54.82945530517664
+    },
+    {
+      "frequency_group": "501-1000",
+      "categories": 27,
+      "training_products": 18576,
+      "evaluation_products": 720,
+      "macro_precision": 67.97356279282333,
+      "macro_recall": 61.47477796855334,
+      "macro_f1": 61.449888460565354
+    },
+    {
+      "frequency_group": "1001-5000",
+      "categories": 28,
+      "training_products": 49389,
+      "evaluation_products": 1863,
+      "macro_precision": 65.71070832556077,
+      "macro_recall": 69.16018908062077,
+      "macro_f1": 65.36573337129757
+    },
+    {
+      "frequency_group": "5000+",
+      "categories": 4,
+      "training_products": 42758,
+      "evaluation_products": 1368,
+      "macro_precision": 79.12447052478697,
+      "macro_recall": 85.57218257190758,
+      "macro_f1": 81.60349866141739
+    }
+  ],
+  "one_vs_rest": [
+    {
+      "category": "Handmade Products > Home & Kitchen > Artwork > Prints",
+      "tp": 477,
+      "fp": 108,
+      "fn": 22,
+      "tn": 4393,
+      "precision": 81.53846153846153,
+      "recall": 95.59118236472945,
+      "f1": 88.00738007380073
+    },
+    {
+      "category": "Handmade Products > Jewelry > Necklaces",
+      "tp": 16,
+      "fp": 5,
+      "fn": 46,
+      "tn": 4933,
+      "precision": 76.19047619047619,
+      "recall": 25.806451612903224,
+      "f1": 38.554216867469876
+    },
+    {
+      "category": "Handmade Products > Baby > Nursery > Nursery D\u00e9cor",
+      "tp": 2,
+      "fp": 0,
+      "fn": 14,
+      "tn": 4984,
+      "precision": 100.0,
+      "recall": 12.5,
+      "f1": 22.22222222222222
+    }
+  ]
+}
