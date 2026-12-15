@@ -21,3 +21,13 @@ checkpoints/
 # Misc
 *.zip
 .env
+
+# Run outputs: product titles, predictions and large logs stay local
+results/
+release/
+build/
+notebooks/experiments/
+notebooks/*.json
+notebooks/*.jsonl
+notebooks/*.csv
+.gradio/

@@ -12,9 +12,17 @@ dependencies = [
     "matplotlib>=3.11",
     "tqdm>=4.70",
     "tensorflow>=2.22",   # only to read OpenAI's original GPT-2 checkpoint files
+    "scikit-learn>=1.10.0",
+    "pydantic>=2.14.4",
+    "ollama>=0.6.5",
+    "huggingface-hub>=2.7.0",
+    "safetensors>=0.8.0",
 ]
 
 [dependency-groups]
+demo = [
+    "gradio>=6.33.0",
+]
 dev = ["pytest>=9.2", "jupyterlab"]
 
 [build-system]
